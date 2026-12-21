@@ -8,7 +8,7 @@ This repository focuses exclusively on the **AI assistant pipeline** and backend
 
 ## System Architecture
 
-![Smart Park RAG AI Assistant Architecture](images/smart-park-rag-architecture.png)
+![Smart Park RAG AI Assistant Architecture](images/smart-park-rag-architecture.png.jpeg)
 
 ---
 

@@ -1,0 +1,12 @@
+.env
+*.pem
+*.key
+chroma_db/
+chatbot/chroma_db/
+sila_park_full_knowledge.json
+chatbot/sila_park_full_knowledge.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

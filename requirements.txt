@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+deep-translator
+fastapi
+uvicorn
+pydantic
+boto3
+langchain-core
+langchain-chroma
+langchain-huggingface
+langchain-groq
+chromadb
+sentence-transformers

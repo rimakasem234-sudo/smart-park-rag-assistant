@@ -45,7 +45,7 @@ Within this 7-member team project, my individual technical contributions focused
 ## Architecture Visuals
 
 ### AWS Cloud Layer
-![AWS Cloud Architecture](docs/images/aws_cloud_architecture.webp)
+![AWS Cloud Architecture](docs/images/aws_cloud_architecture.webp.png)
 
 *Note: Time-series cloud storage uses **InfluxDB Cloud** (labeled slightly incorrectly as `InfluxD8` in the slide graphic).*
 

@@ -50,7 +50,7 @@ Within this 7-member team project, my individual technical contributions focused
 *Note: Time-series cloud storage uses **InfluxDB Cloud** (labeled slightly incorrectly as `InfluxD8` in the slide graphic).*
 
 ### RAG Conversational Assistant Pipeline
-![RAG Chatbot Flow](docs/images/rag_chatbot_flow.webp)
+![RAG Chatbot Flow](docs/images/rag_chatbot_flow.webp.png)
 
 *Note: In the implemented prototype, retrieval queries a curated and scraped **ChromaDB** knowledge base (rather than live sensor feeds) to ground responses and reduce hallucinations.*
 

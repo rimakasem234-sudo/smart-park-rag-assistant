@@ -137,10 +137,7 @@ curl -X POST http://localhost:8000/chat \
 
 ## Related Publication
 
-This prototype is related to our published research on an **Edge-Cloud IoT and Digital Twin architecture** for *I Giganti della Sila* (presented at **IEEE SWC 2026**).
-- **Paper (IEEE Xplore / DOI):** `[Add IEEE Xplore / DOI Link Here]`
-
----
-
-## Security Note
-All API keys, X.509 certificates, EC2 IP addresses/instance IDs, SSH keys, university student IDs, and live API Gateway URLs have been removed or redacted prior to publication.
+This prototype is related to our published research on an **Edge-Cloud IoT and Digital Twin architecture** for *I Giganti della Sila*:
+- **Paper:** *An Edge–Cloud Digital Twin Platform for Intelligent Smart Park Services* — **2026 IEEE Smart World Congress (SWC)**
+- **IEEE Xplore:** https://ieeexplore.ieee.org/document/11764067
+- **DOI:** `10.1109/SWC69865.2026.11764067`
